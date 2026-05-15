@@ -35,4 +35,4 @@ Various tools were used throughout the requirements engineering process to suppo
 ## 5 GitHub Wiki
 **Purpose:** Host, organize, and present the final Requirements Engineering report online.  
 **Justification:** GitHub Wiki allows structured pages, interlinking between sections, and easy access to all report content, diagrams, and tables. It serves as a professional platform to document, share, and maintain the assignment outputs in an organized way.  
-**Link to Wiki:** [GitHub Wiki – AIU Moodle LMS RE](#)  <!-- Replace # with your Wiki repository URL -->
+**Link to Wiki:** [GitHub Wiki – AIU Moodle LMS RE](https://github.com/saif2bd/AIU-Moodle-LMS-RE/wiki/Home)  <!-- Replace # with your Wiki repository URL -->

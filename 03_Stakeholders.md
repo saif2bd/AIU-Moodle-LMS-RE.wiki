@@ -1,6 +1,6 @@
 # Stakeholder Analysis
 
-## 2.1 Identified Stakeholders and Their Needs
+## Identified Stakeholders and Their Needs
 
 Stakeholder analysis helps identify the individuals and groups who interact with the AIU Moodle LMS and influence its requirements. 
 

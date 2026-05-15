@@ -11,4 +11,3 @@ The Wiki includes:
 - [Requirements Prioritisation – MoSCoW](MoSCoW_Prioritisation)
 - [Traceability Matrix](Traceability_Matrix)
 - [Tool Usage](Tool_Usage)
-- [References](References)
